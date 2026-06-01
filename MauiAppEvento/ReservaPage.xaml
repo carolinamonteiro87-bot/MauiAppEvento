@@ -1,0 +1,76 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppEvento.ReservaPage"
+             Title="Reserva"
+             BackgroundColor="#F3E8FF">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="18">
+
+            <Label Text="Reserva do Evento"
+                   FontSize="30"
+                   FontAttributes="Bold"
+                   TextColor="#6D28D9"
+                   HorizontalOptions="Center"/>
+
+            <Border BackgroundColor="#E9D5FF"
+                    StrokeShape="RoundRectangle 25"
+                    Padding="20">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Nome do evento" TextColor="#4C1D95"/>
+                    <Entry x:Name="EntryEvento"
+                           BackgroundColor="White"/>
+
+                    <Label Text="Data de início" TextColor="#4C1D95"/>
+                    <DatePicker x:Name="DateInicio"
+                                BackgroundColor="White"/>
+
+                    <Label Text="Data de término" TextColor="#4C1D95"/>
+                    <DatePicker x:Name="DateTermino"
+                                BackgroundColor="White"/>
+
+                    <Label Text="Número de participantes" TextColor="#4C1D95"/>
+                    <Entry x:Name="EntryParticipantes"
+                           Placeholder="Digite a quantidade"
+                           Keyboard="Numeric"
+                           BackgroundColor="White"/>
+
+                    <Label Text="Local do evento" TextColor="#4C1D95"/>
+                    <Entry x:Name="EntryLocal"
+                           Text="Centro de Convenções"
+                           BackgroundColor="White"/>
+
+                    <Label Text="Categoria" TextColor="#4C1D95"/>
+                    <Picker x:Name="PickerCategoria"
+                            Title="Escolha a categoria"
+                            BackgroundColor="White"
+                            SelectedIndexChanged="PickerCategoria_SelectedIndexChanged">
+                        <Picker.Items>
+                            <x:String>Gold</x:String>
+                            <x:String>Platinum</x:String>
+                            <x:String>Premium</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <Label x:Name="LabelPreco"
+                           Text="Custo por participante: R$ 0,00"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#6D28D9"
+                           HorizontalOptions="Center"/>
+
+                    <Button Text="Ver resumo"
+                            BackgroundColor="#7E22CE"
+                            TextColor="White"
+                            CornerRadius="20"
+                            HeightRequest="55"
+                            Clicked="BtnResumo_Clicked"/>
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

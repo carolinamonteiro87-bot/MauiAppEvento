@@ -1,0 +1,34 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppEvento.MainPage"
+             BackgroundColor="#F3E8FF">
+
+    <VerticalStackLayout Padding="30" Spacing="25" VerticalOptions="Center">
+
+        <Label Text="Agenda de Eventos Dev"
+               FontSize="40"
+               FontAttributes="Bold"
+               TextColor="#6D28D9"
+               HorizontalOptions="Center"/>
+
+        <Label Text="Eventos de tecnologia, inovação e programação"
+               FontSize="18"
+               TextColor="#4C1D95"
+               HorizontalTextAlignment="Center"/>
+
+        <Button Text="Sobre"
+                BackgroundColor="#A855F7"
+                TextColor="White"
+                CornerRadius="20"
+                HeightRequest="55"
+                Clicked="BtnSobre_Clicked"/>
+
+        <Button Text="Reserva dos Eventos"
+                BackgroundColor="#7E22CE"
+                TextColor="White"
+                CornerRadius="20"
+                HeightRequest="55"
+                Clicked="BtnReserva_Clicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>

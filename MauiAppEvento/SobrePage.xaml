@@ -1,0 +1,37 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppEvento.SobrePage"
+             Title="Sobre"
+             BackgroundColor="#F3E8FF">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <Border BackgroundColor="#E9D5FF"
+                    StrokeShape="RoundRectangle 25"
+                    Padding="25">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label Text="Sobre o espaço de eventos Dev"
+                           FontSize="28"
+                           FontAttributes="Bold"
+                           TextColor="#6D28D9"
+                           HorizontalOptions="Center"/>
+
+                    <Label Text="É um espaço de eventos de tecnologia com palestras, oficinas e networking para quem gosta de programação e inovação."
+                           FontSize="17"
+                           TextColor="#4C1D95"
+                           HorizontalTextAlignment="Center"/>
+
+                    <Label Text="Categorias disponíveis: Gold, Platinum e Premium."
+                           FontSize="17"
+                           TextColor="#4C1D95"
+                           HorizontalTextAlignment="Center"/>
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
